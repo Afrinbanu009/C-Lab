@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main()
+{
+int tam,eng,mat,sci,soc,total;
+float avg;
+printf("enter the tamil mark");
+scanf("%d",&tam);
+printf("enter the english mark");
+scanf("%d",&eng);
+printf("enter the maths mark");
+scanf("%d",&mat);
+printf("enter the science mark");
+scanf("%d",&sci);
+printf("enter the social mark");
+scanf("%d",&soc);
+total=tam+eng+mat+sci+soc;
+printf("total=%d",total);
+avg=total/5;
+printf("avg=%.2f\n",avg);
+return 0;
+}
