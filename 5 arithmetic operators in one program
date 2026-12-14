@@ -1,0 +1,20 @@
+#include <stdio.h>
+int main()
+{ 
+int a,b:
+printf("Enter the number");
+scanf("%d",&a);
+printf("Enter the number");
+scanf("%d",&b);
+add=a+b;
+sub=a-b;
+multiple=a*b;
+divide=a/b;
+modulus=a%b;
+printf("add=%d",add);
+printf("sub=%d",sub);
+printf("multiple=%d",multiple);
+printf("divide=%d",divide);
+printf("modulus=%d",modulus);
+retuen 0;
+}
