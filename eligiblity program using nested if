@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main( )
+{
+    int age, voterid;
+    printf("enter a age:");
+    scanf("%d",&age);
+    printf("enter the voterid:");
+    scanf("%d",&voterid);
+  if(age >= 18)
+  {
+    if(voterid == 1)
+    {
+        printf("eligible to vote");
+    }
+    else
+    {
+        printf("not eligible to vote");
+    }
+  }
+  return 0;
+}
