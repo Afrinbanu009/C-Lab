@@ -1,0 +1,14 @@
+#include <stdio.h>
+int main()
+{
+    char str[20];
+    int i,count=0;
+    printf("enter a string:");
+    scanf("%s",&str); 
+  for(i=0;str[i] !='D';i++)
+  {
+    count++;
+  }
+  printf("number of string counted is %d",count);
+  return 0;
+}
