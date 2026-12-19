@@ -1,0 +1,19 @@
+#include <iostream>
+#include <string>
+using namespace std;
+class computer
+{
+   public:
+    string model;
+    int myear;
+ computer(string s, int y = 2009)
+ {
+    cout<<s<<y<<endl;
+ }
+};
+int main( )
+{
+ computer c ("LENOVA");
+ computer s ("DELL", 2009);
+    return 0;
+}            
