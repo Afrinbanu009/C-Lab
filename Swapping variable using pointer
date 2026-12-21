@@ -1,0 +1,18 @@
+#include <stdio.h>
+int main()
+{
+    int a, b;
+    printf("enter the number");
+    scanf("%d",&a);
+    printf("enter the number");
+    scanf("%d",&b);
+    int *p = &a;
+    int *q = &b;
+    *p = (*p)+(*q);
+    *q = (*p)-(*q);
+    *p = (*p)-(*q);
+    printf("swapping variable\n");
+    printf("*p=%d\n",*p);
+    printf("*q=%d\n",*q);
+    return 0;
+}
